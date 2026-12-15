@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-label="Illustration of a real OCR test locating Salva documento">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;fill:#e9efff;font-size:24px;font-weight:600}
+.mono{font-family:Menlo,monospace;font-size:15px;fill:#70dfc1}
+.fade{animation:fade 5s infinite} .scan{animation:move 5s infinite}
+@keyframes fade{0%,21%{opacity:0}33%,91%{opacity:1}100%{opacity:0}}
+@keyframes move{0%{opacity:0;transform:translateY(0px)}7%{opacity:1}30%{transform:translateY(110px);opacity:1}40%,100%{opacity:0;transform:translateY(110px)}}
+@media(prefers-reduced-motion:reduce){.fade,.scan{animation:none}.scan{opacity:0}}
+</style>
+<rect width="960" height="400" fill="#0c1323"/>
+<rect x="24" y="22" width="32" height="32" rx="8" fill="#71dfbe"/>
+<path d="M33 30l8 6-8 6m10 1h6" fill="none" stroke="#0c1323" stroke-width="3"/>
+<text x="72" y="45">macOS Computer Use MCP</text>
+<text x="404" y="45" style="font-size:17px;fill:#a0b3d3">/　Apple Vision</text>
+<rect x="24" y="76" width="338" height="297" rx="17" fill="#151f33" stroke="#304159"/>
+<text x="46" y="113" class="mono">01 / INSTRUCTION</text>
+<text x="46" y="157" style="font-size:26px">Find a label</text>
+<text x="46" y="193" style="fill:#acbad2;font-size:17px;font-weight:400">Locate text in a window.</text>
+<rect x="46" y="223" width="294" height="75" rx="10" fill="#0c1323"/>
+<text x="60" y="249" class="mono" style="fill:#c0b4ff">find(window,</text>
+<text x="81" y="274" class="mono" style="fill:#eaf0fc">"Salva documento")</text>
+<circle cx="55" cy="338" r="6" fill="#70dfc1"/>
+<text x="72" y="343" style="font-size:17px">OCR match</text>
+<rect x="380" y="76" width="556" height="297" rx="17" fill="#f1f4fb"/>
+<circle cx="403" cy="101" r="5" fill="#fe7874"/><circle cx="421" cy="101" r="5" fill="#ffc455"/><circle cx="439" cy="101" r="5" fill="#40cba4"/>
+<text x="465" y="107" style="font-size:16px;fill:#4f5e7e">Mac Use · Test</text>
+<path d="M380 125H936" stroke="#c4cce2"/>
+<rect x="412" y="265" width="482" height="50" rx="8" stroke="#c5cfe4" stroke-width="2" fill="white"/>
+<text x="437" y="197" style="font-size:28px;fill:#253557">Salva documento</text>
+<path class="scan" d="M395 129H921" stroke="#319ec6" stroke-width="3"/>
+<g class="fade">
+<rect x="422" y="161" width="271" height="52" rx="7" fill="#48c69b" fill-opacity=".14" stroke="#168463" stroke-width="3"/>
+<rect x="705" y="166" width="196" height="42" rx="9" fill="#173f39"/>
+<text x="722" y="193" class="mono" style="font-size:18px">x 163 · y 100</text>
+</g></svg>

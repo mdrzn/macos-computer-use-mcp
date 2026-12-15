@@ -1,0 +1,15 @@
+bin/
+.DS_Store
+__pycache__/
+*.pem
+*.log
+.control.lock
+PAUSED
+.refs/
+.armed
+.voice*
+PIANO.md
+docs/PROPOSTA-ORIGINALE.md
+*.key
+*.p12
+*.wav
