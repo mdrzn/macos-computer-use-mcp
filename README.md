@@ -74,3 +74,5 @@ To remove the Codex registration, run `codex mcp remove mac-use`, stop any bridg
 ## Credits
 
 Background control, activity feedback and double-Esc pause were inspired by [Freefall](https://github.com/walidboulanouar/freefall). This project is independently implemented. Optional models and dependencies retain their respective licenses.
+
+<a href="https://github.com/mdrzn/macos-computer-use-mcp/releases"><img height="20" src="https://shieldcn.dev/github/downloads-all/mdrzn/macos-computer-use-mcp.svg?split=true&amp;label=downloads" alt="Release downloads"></a>
